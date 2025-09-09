@@ -232,6 +232,7 @@ echo "<h1>Type Casting</h1>";
 
 $number_string = "123.45";
 $number_int = (int)$number_string; // Cast to integer
+$number_val = intval($number_string); // Convert to integer using the intval() function
 $number_float = (float)$number_string; // Cast to float
 
 var_dump($number_string);
