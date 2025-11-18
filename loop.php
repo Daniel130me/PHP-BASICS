@@ -155,9 +155,4 @@ for ($i = 0; $i < 10; $i++) {
  echo "The number is: $i <br>";
 }
 
-/*
-This concludes our comprehensive note on PHP loops. 
-Mastering these loop structures will enable you to write efficient and powerful PHP code.
-*/
-
 ?>
