@@ -3,7 +3,6 @@
 // # PHP Conditional Statements: A Comprehensive Guide for Students
 
 /*
-In this note, we'll dive into conditional statements in PHP. 
 Conditional statements allow you to perform different actions for different decisions. 
 They are a fundamental part of programming, enabling your scripts to respond to different situations and user inputs.
 */
@@ -171,10 +170,5 @@ $message = $user_logged_in ? "Welcome back!" : "Please log in.";
 
 echo $message;
 echo "<br><br>";
-
-/*
-This concludes our comprehensive note on PHP conditional statements. 
-By mastering these, you can create dynamic and intelligent web applications that respond to various scenarios.
-*/
 
 ?>
