@@ -2,8 +2,7 @@
 
 // # PHP Loops: A Comprehensive Guide for Students
 
-/*
-Welcome! In this note, we will explore loops in PHP. 
+/* 
 Loops are used to execute the same block of code repeatedly, until a certain condition is met. 
 They are essential for automating repetitive tasks and processing large amounts of data.
 */
