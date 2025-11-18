@@ -3,7 +3,6 @@
 // # PHP Data Types: A Comprehensive Guide for Students
 
 /*
-Welcome to the world of PHP! In this note, we'll explore one of the fundamental concepts of any programming language: Data Types. 
 Understanding data types is crucial because it determines what kind of data you can store and manipulate in your PHP scripts.
 */
 
@@ -241,11 +240,5 @@ var_dump($number_int); // Output: int(123)
 echo "<br>";
 var_dump($number_float); // Output: float(123.45)
 echo "<br><br>";
-
-/*
-This concludes our comprehensive note on PHP data types. 
-Understanding these concepts is the first step to becoming a proficient PHP developer.
-Keep practicing and exploring!
-*/
 
 ?>
