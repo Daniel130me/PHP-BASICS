@@ -3,7 +3,6 @@
 // # PHP Functions: A Comprehensive Guide for Students
 
 /*
-Welcome! In this note, we will explore functions in PHP. 
 Functions are reusable blocks of code that perform a specific task. 
 They are essential for organizing your code, making it more readable, and avoiding repetition.
 */
@@ -207,11 +206,5 @@ $obj->myPublicFunction(); // Accessible from outside the class
 ```
 */
 
-
-
-/*
-This concludes our comprehensive note on PHP functions. 
-Mastering functions will greatly improve your ability to write clean, organized, and reusable PHP code.
-*/
 
 ?>
